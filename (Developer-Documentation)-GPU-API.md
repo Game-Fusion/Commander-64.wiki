@@ -41,6 +41,7 @@ eg: gpu.cursPos(1,1)
 gpu.cursBlink(bool)
 
 Set cursor blink to true or false (bool = boolean).
+
 eg: gpu.cursBlink(true)
 
 Sets cursor blink to true
