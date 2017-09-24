@@ -1,5 +1,7 @@
 The GPU API is a flexible, complete API for all of your graphics needs. This is complete documentation of all GPU commands, what they do and how to use them.
 
+## Basic clearing and colour setting functions
+
 -----
 
 gpu.blit(text, textcol, backcol)
@@ -26,7 +28,21 @@ Prints text in the middle of the line requested by "y"
 
 eg: center(1, "Hello world")
 
-Prints centered text on line 1 saying "Hello world"
+-----
+
+gpu.slowWrite(text, speed)
+
+Writes text character-by-character at the specified speed.
+
+eg: gpu.slowWrite("Hello world", 12)
+
+-----
+
+gpu.slowPrint(text, speed)
+
+Prints text character by character at the specified speed.
+
+eg: gpu.slowPrint("Hello world", 13)
 
 -----
 
@@ -60,7 +76,7 @@ gpu.setBg(col)
 
 Sets the background colour
 
-eg: gpu.setBg(black)
+eg: gpu.setBg("black")
 
 -----
 
@@ -68,7 +84,7 @@ gpu.setTxt(col)
 
 Sets the text colour
 
-eg: gpu.setTxt(white)
+eg: gpu.setTxt("white")
 
 -----
 
@@ -76,7 +92,7 @@ gpu.clearBg(back)
 
 Sets the specified background colour (back) and clears the screen with it.
 
-eg: gpu.clearBg(red)
+eg: gpu.clearBg("red")
 
 -----
 
@@ -86,6 +102,54 @@ Clears the horizontal line specified.
 
 eg: gpu.clrLine(10)
 
-------
+## Paintutils derived functions
 
-This will be finished soon
+-----
+
+gpu.loadImg(path)
+
+Loads an image from the path specified into memory.
+
+eg: gpu.loadImg("/pasta")
+
+-----
+
+gpu.drawImg(img, x, y)
+
+Draws an image ("img" is a variable) stored in memory at the specified coordinates.
+
+eg: gpu.drawImg(image, 5, 3)
+
+-----
+
+gpu.drawPixel(x, y, colour)
+
+Draws a pixel at specified coordinates in the given colour.
+
+eg: gpu.drawPixel(36, 15, "blue")
+
+-----
+
+gpu.drawLine(x1, y1, x2, y2, colour)
+
+Draws a line from X1/Y1 to X2/Y2, in the specified colour.
+
+eg: gpu.drawLine(1, 1, 49, 1, "green")
+
+-----
+
+gpu.drawBox(x1, y1, x2, y2, colour)
+
+Draws an unfilled box from X1/Y1 to X2/Y2 in the specified colour.
+
+eg: gpu.drawBox(5, 5, 10, 10, "brown")
+
+-----
+
+gpu.drawFilledBox(x1, y1, x2, y2, colour)
+
+Draws a filled box from X1/Y1 to X2/Y2 in the specified colour.
+
+eg: gpu.drawFilledBox(2, 2, 12, 12, "yellow")
+
+-----
