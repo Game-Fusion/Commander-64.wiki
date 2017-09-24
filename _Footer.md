@@ -1,1 +1,1 @@
-This is currently a WORK IN PROGRESS area. 
+The CPU instruction set is constantly expanding and revising. Please bear this in mind when viewing this documentation.
