@@ -192,6 +192,79 @@ iop.pGetNames("side")
 
 Obtains name info of a peripheral at a specified side.
 
+## Redstone
+
+-----
+
+iop.rGetSides()
+
+Returns list of valid redstone sides.
+
+-----
+
+iop.rGetInput("side")
+
+Checks redstone input at a specified side.
+
+-----
+
+iop.rSetOutput("side", true/false)
+
+Sets redstone output at a specified side.
+
+-----
+
+iop.rGetOutput("side")
+
+Checks redstone output at a specified side.
+
+-----
+
+iop.rGetAnalogInput("side")
+
+Checks redstone input signal strength (0-15) at a specified side.
+
+-----
+
+iop.rSetAnalogOutput("side", 0-15)
+
+Sets redstone signal strength at a specified side.
+
+-----
+
+iop.rGetAnalogOutput("side")
+
+Checks redstone output signal strength at a specified side.
+
+-----
+
+iop.rGetBundledInput("side")
+
+Checks bundled redstone input at a specified side.
+
+_Bundled redstone carries 16 redstone signals, represented by a 16-bit unsigned integer._
+
+-----
+
+iop.rSetBundledOutput("side", 0-65535)
+
+Sets bundled redstone output at a specified side.
+
+-----
+
+iop.rGetBundledOutput("side")
+
+Checks bundled redstone output at a specified side.
+
+-----
+
+iop.rTestBundledInput("side", 0-65535)
+
+Compares bundled redstone input at a specified side with a 16-bit unsigned integer.
+```
+(input & testValue) == testValue
+```
+
 -----
 
 WORK IN PROGRESS
