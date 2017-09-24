@@ -267,4 +267,8 @@ Compares bundled redstone input at a specified side with a 16-bit unsigned integ
 
 -----
 
-WORK IN PROGRESS
+iop.getKeyName(keyID)
+
+Returns the key name with the specified ID.
+
+-----
